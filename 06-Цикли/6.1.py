@@ -1,13 +1,15 @@
-n = int(input("Введіть натуральне число n: "))
+n = 12345
 
 suma = 0
 dobutok = 1
 
 while n > 0:
-    cyfra = n % 10      # Отримуємо останню цифру
-    suma += cyfra       # Додаємо її до суми
-    dobutok *= cyfra    # Множимо на поточний добуток
-    n //= 10            # Відкидаємо останню цифру
+    cyfra = n % 10
+    #print(cyfra)      
+    suma += cyfra       
+    dobutok *= cyfra
+    #print(dobutok)    
+    n //= 10            
 
-print("Сума цифр:", suma)
-print("Добуток цифр:", dobutok)
+print(f'Сума цифр: {suma}')
+print(f'Добуток цифр: {dobutok}')
