@@ -1,4 +1,4 @@
-n = 20
+n = int(input("Ввести: ")) #20
 
 primes = []
 for i in range(2, n + 1):

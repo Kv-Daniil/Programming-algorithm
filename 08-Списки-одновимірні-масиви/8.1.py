@@ -1,4 +1,4 @@
-a = [1,2,3,4]
+a = list(map(int, input("Ввести, без ком: ").split())) #[1,2,3,4]
 
 product = 1
 total = sum(a)

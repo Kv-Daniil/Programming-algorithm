@@ -1,4 +1,4 @@
-n = [1, -5, 3, -2]
+n = list(map(int, input("Ввести, без ком: ").split())) #[1, -5, 3, -2]
 n_2 = n.copy()
 count_n = 0
 

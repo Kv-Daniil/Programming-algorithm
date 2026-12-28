@@ -1,4 +1,4 @@
-s = "абракадабра"
+s = str(input("Ввести: ")) #"абракадабра"
 
 words = list(s)
 print(words)

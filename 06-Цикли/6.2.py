@@ -1,4 +1,4 @@
-n = 70524
+n = int(input("Ввести: ")) #70524
 
 n_print = n + 0
 count_1 = 0

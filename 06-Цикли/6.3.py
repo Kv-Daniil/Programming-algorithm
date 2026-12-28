@@ -1,4 +1,4 @@
-n = 54902
+n = int(input("Ввести: ")) #54902
 
 max_digit = n % 10
 min_digit = n % 10

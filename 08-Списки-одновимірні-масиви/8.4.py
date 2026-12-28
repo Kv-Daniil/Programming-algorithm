@@ -1,4 +1,4 @@
-n = [10, 20, 30, 40]
+n = list(map(int, input("Ввести, без ком: ").split())) #[10, 20, 30, 40]
 
 even_sum = 0
 odd_sum = 0

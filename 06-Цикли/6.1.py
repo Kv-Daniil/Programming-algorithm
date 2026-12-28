@@ -1,4 +1,4 @@
-n = 12345
+n = int(input("Ввести: ")) #12345
 
 suma = 0
 dobutok = 1

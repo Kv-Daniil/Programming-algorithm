@@ -1,4 +1,4 @@
-n = 12345
+n = int(input("Ввести: ")) #12345
 result = 0
 
 while n > 0:

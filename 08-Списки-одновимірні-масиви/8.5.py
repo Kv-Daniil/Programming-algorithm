@@ -1,4 +1,4 @@
-n = [1,2,3,4]
+n = list(map(int, input("Ввести, без ком: ").split())) #[1,2,3,4]
 b = len(n)
 res = []
 

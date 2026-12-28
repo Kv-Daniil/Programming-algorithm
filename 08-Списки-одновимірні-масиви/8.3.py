@@ -1,4 +1,4 @@
-a = [1, -5, 0, 7, -2]
+a = list(map(int, input("Ввести, без ком: ").split())) #[1, -5, 0, 7, -2]
 
 for i in a:
     if i > 0 and i != 0:
